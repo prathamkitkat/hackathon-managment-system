@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+opencv-python-headless
+pytesseract
+Pillow
+supabase
+python-jose
